@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 2 | Tier 1 | 23.5h | 8 |
+| Week 2 | Tier 1 | 23.75h | 8 |
 
 ## Contents
 
@@ -105,7 +105,7 @@ I tidied up my GitHub repository finishing the readme.
 
 ### 2026-12-13: # Prep
 
-**3.75h**
+**4h**
 
 # Prep
 I marked the metal rod on where i needed to cut. 
